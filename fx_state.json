@@ -11,8 +11,8 @@
   },
   "EUR_USD": {
    "bias": "bear",
-   "zone_key": "bear|2026-11-29 22:00:00+00:00|2026-11-25 14:00:00+00:00",
-   "stage": "approaching",
+   "zone_key": "bear|2026-11-30 14:00:00+00:00|2026-11-25 14:00:00+00:00",
+   "stage": "waiting",
    "sweeps": [
     "Previous day high|2026-11-09",
     "Asian high|2026-11-10",
@@ -28,7 +28,7 @@
   },
   "GBP_USD": {
    "bias": "bear",
-   "zone_key": "bear|2026-11-29 22:00:00+00:00|2026-11-27 06:00:00+00:00",
+   "zone_key": "bear|2026-11-30 10:00:00+00:00|2026-11-27 06:00:00+00:00",
    "stage": "waiting",
    "sweeps": [
     "Previous day high|2026-11-09",
@@ -82,7 +82,7 @@
   },
   "NZD_USD": {
    "bias": "bear",
-   "zone_key": "bear|2026-11-30 06:00:00+00:00|2026-11-26 22:00:00+00:00",
+   "zone_key": "bear|2026-11-30 10:00:00+00:00|2026-11-26 22:00:00+00:00",
    "stage": "waiting",
    "sweeps": [
     "Previous day high|2026-11-09",
