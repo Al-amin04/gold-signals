@@ -1,12 +1,13 @@
 {
  "pairs": {
   "XAU_USD": {
-   "bias": "bull",
-   "zone_key": "bull|2026-12-04 18:00:00+00:00|2026-12-04 06:00:00+00:00",
-   "stage": "waiting",
+   "bias": "bear",
+   "zone_key": "bear|2026-12-08 22:00:00+00:00|2026-12-08 06:00:00+00:00",
+   "stage": "mitigated",
    "sweeps": [
     "Asian high|2026-11-17",
-    "Previous day high|2026-11-26"
+    "Previous day high|2026-11-26",
+    "Asian high|2026-12-09"
    ]
   },
   "EUR_USD": {
@@ -27,18 +28,18 @@
    ]
   },
   "GBP_USD": {
-   "bias": "bear",
-   "zone_key": "bear|2026-12-04 02:00:00+00:00|2026-12-03 06:00:00+00:00",
-   "stage": "invalid",
+   "bias": "bull",
+   "zone_key": "bull|2026-12-09 06:00:00+00:00|2026-12-07 10:00:00+00:00",
+   "stage": "waiting",
    "sweeps": [
     "Previous day high|2026-11-09",
     "Asian high|2026-11-10"
    ]
   },
   "USD_JPY": {
-   "bias": "bear",
-   "zone_key": "bear|2026-12-07 14:00:00+00:00|2026-12-04 06:00:00+00:00",
-   "stage": "mitigated",
+   "bias": "bull",
+   "zone_key": "bull|2026-12-09 06:00:00+00:00|2026-12-07 22:00:00+00:00",
+   "stage": "waiting",
    "sweeps": [
     "Previous day low|2026-11-19",
     "Asian high|2026-11-23",
@@ -53,8 +54,8 @@
   },
   "GBP_JPY": {
    "bias": "bull",
-   "zone_key": "bull|2026-12-02 06:00:00+00:00|2026-11-30 10:00:00+00:00",
-   "stage": "mitigated",
+   "zone_key": "bull|2026-12-08 14:00:00+00:00|2026-12-07 22:00:00+00:00",
+   "stage": "waiting",
    "sweeps": [
     "Asian high|2026-11-19",
     "Asian high|2026-11-24",
@@ -89,13 +90,14 @@
     "Previous day high|2026-12-03",
     "Asian high|2026-12-04",
     "Previous day high|2026-12-07",
-    "Asian high|2026-12-08"
+    "Asian high|2026-12-08",
+    "Asian high|2026-12-09"
    ]
   },
   "NZD_USD": {
    "bias": "bull",
-   "zone_key": "bull|2026-12-08 14:00:00+00:00|2026-12-08 06:00:00+00:00",
-   "stage": "mitigated",
+   "zone_key": "bull|2026-12-08 22:00:00+00:00|2026-12-04 06:00:00+00:00",
+   "stage": "waiting",
    "sweeps": [
     "Previous day high|2026-11-09",
     "Asian high|2026-11-10",
@@ -104,5 +106,5 @@
    ]
   }
  },
- "status_date": "2026-12-08"
+ "status_date": "2026-12-09"
 }
