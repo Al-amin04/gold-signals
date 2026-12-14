@@ -32,7 +32,7 @@
   },
   "GBP_USD": {
    "bias": "bear",
-   "zone_key": "bear|2026-12-10 18:00:00+00:00|2026-12-09 10:00:00+00:00",
+   "zone_key": "bear|2026-12-14 06:00:00+00:00|2026-12-11 06:00:00+00:00",
    "stage": "waiting",
    "sweeps": [
     "Previous day high|2026-11-09",
@@ -41,8 +41,8 @@
   },
   "USD_JPY": {
    "bias": "bull",
-   "zone_key": "bull|2026-12-10 14:00:00+00:00|2026-12-07 22:00:00+00:00",
-   "stage": "waiting",
+   "zone_key": "bull|2026-12-14 06:00:00+00:00|2026-12-11 06:00:00+00:00",
+   "stage": "approaching",
    "sweeps": [
     "Previous day low|2026-11-19",
     "Asian high|2026-11-23",
@@ -71,7 +71,9 @@
     "Previous day low|2026-12-09",
     "Asian low|2026-12-10",
     "Previous day low|2026-12-10",
-    "Asian low|2026-12-11"
+    "Asian low|2026-12-11",
+    "Previous day low|2026-12-13",
+    "Asian low|2026-12-14"
    ]
   },
   "AUD_USD": {
@@ -84,8 +86,8 @@
   },
   "USD_CAD": {
    "bias": "bull",
-   "zone_key": "bull|2026-12-10 14:00:00+00:00|2026-12-09 18:00:00+00:00",
-   "stage": "mitigated",
+   "zone_key": "bull|2026-12-14 10:00:00+00:00|2026-12-11 06:00:00+00:00",
+   "stage": "approaching",
    "sweeps": [
     "Previous day low|2026-11-18",
     "Asian low|2026-11-19",
@@ -115,5 +117,5 @@
    ]
   }
  },
- "status_date": "2026-12-11"
+ "status_date": "2026-12-14"
 }
