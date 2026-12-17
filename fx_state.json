@@ -3,20 +3,22 @@
   "XAU_USD": {
    "bias": "bear",
    "zone_key": "bear|2026-12-16 14:00:00+00:00|2026-12-11 18:00:00+00:00",
-   "stage": "waiting",
+   "stage": "mitigated",
    "sweeps": [
     "Asian high|2026-11-17",
     "Previous day high|2026-11-26",
     "Asian high|2026-12-09",
     "Asian high|2026-12-11",
     "Previous day high|2026-12-13",
-    "Asian high|2026-12-15"
+    "Asian high|2026-12-15",
+    "Previous day high|2026-12-16",
+    "Asian high|2026-12-17"
    ]
   },
   "EUR_USD": {
    "bias": "bear",
    "zone_key": "bear|2026-12-16 06:00:00+00:00|2026-12-15 14:00:00+00:00",
-   "stage": "waiting",
+   "stage": "approaching",
    "sweeps": [
     "Previous day high|2026-11-09",
     "Asian high|2026-11-10",
@@ -34,7 +36,7 @@
   "GBP_USD": {
    "bias": "bear",
    "zone_key": "bear|2026-12-16 06:00:00+00:00|2026-12-15 14:00:00+00:00",
-   "stage": "waiting",
+   "stage": "approaching",
    "sweeps": [
     "Previous day high|2026-11-09",
     "Asian high|2026-11-10"
@@ -109,14 +111,15 @@
   "NZD_USD": {
    "bias": "bear",
    "zone_key": "bear|2026-12-16 10:00:00+00:00|2026-12-15 14:00:00+00:00",
-   "stage": "waiting",
+   "stage": "mitigated",
    "sweeps": [
     "Previous day high|2026-11-09",
     "Asian high|2026-11-10",
     "Previous day low|2026-11-19",
     "Asian low|2026-11-19",
     "Asian high|2026-12-11",
-    "Asian high|2026-12-15"
+    "Asian high|2026-12-15",
+    "Asian high|2026-12-17"
    ]
   }
  },
