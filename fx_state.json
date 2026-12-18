@@ -47,7 +47,7 @@
   "USD_JPY": {
    "bias": "bear",
    "zone_key": "bear|2026-12-18 02:00:00+00:00|2026-12-16 14:00:00+00:00",
-   "stage": "waiting",
+   "stage": "approaching",
    "sweeps": [
     "Previous day low|2026-11-19",
     "Asian high|2026-11-23",
