@@ -37,16 +37,17 @@
   "GBP_USD": {
    "bias": "bear",
    "zone_key": "bear|2026-12-16 06:00:00+00:00|2026-12-15 14:00:00+00:00",
-   "stage": "approaching",
+   "stage": "mitigated",
    "sweeps": [
     "Previous day high|2026-11-09",
-    "Asian high|2026-11-10"
+    "Asian high|2026-11-10",
+    "Previous day high|2026-12-17"
    ]
   },
   "USD_JPY": {
    "bias": "bear",
-   "zone_key": "bear|2026-12-17 10:00:00+00:00|2026-12-16 14:00:00+00:00",
-   "stage": "approaching",
+   "zone_key": "bear|2026-12-18 02:00:00+00:00|2026-12-16 14:00:00+00:00",
+   "stage": "waiting",
    "sweeps": [
     "Previous day low|2026-11-19",
     "Asian high|2026-11-23",
@@ -126,5 +127,5 @@
    ]
   }
  },
- "status_date": "2026-12-17"
+ "status_date": "2026-12-18"
 }
